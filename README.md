@@ -1,1 +1,1 @@
-# ComfyUI-Qwen3-TTS
+# 🎤 ComfyUI-Qwen3-TTS - Simple Text-to-Speech for Everyone
